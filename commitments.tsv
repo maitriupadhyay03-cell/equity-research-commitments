@@ -1,0 +1,5 @@
+date	id	sha256	note
+2026-12-08	freeze-v1	367af4dd971242c3d9d4d48174688ae9165bc3c4640e6ec3c1ecc90018112f98	FREEZE_MANIFEST_V1.tsv: manifest of the 138 frozen files of strategy version 1 (tag freeze-v1, private repository)
+2026-12-08	protocol-v1	3f725d44c99d2ebec6f366cc5a32dd7f5df0b6e8a5ba6d6f169c905cafd2c6de	PAPER_TRADING_PROTOCOL_V1.md at tag freeze-v1
+2026-12-08	routine-v1	c7fb9caaa4c32d87d08ff1ee3fe040ddbdc6bcb66db5073dd480715d71f87c30	QUARTERLY_ROUTINE_V1.md at tag freeze-v1
+2026-12-08	ledger-format-v1	838aacd24b3ada47b4c4ffd3010498d6bf5ee2d3cf398cf931d5459567363e23	PAPER_LEDGER_FORMAT_V1.md at tag freeze-v1
