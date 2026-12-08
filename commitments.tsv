@@ -3,3 +3,7 @@ date	id	sha256	note
 2026-12-08	protocol-v1	3f725d44c99d2ebec6f366cc5a32dd7f5df0b6e8a5ba6d6f169c905cafd2c6de	PAPER_TRADING_PROTOCOL_V1.md at tag freeze-v1
 2026-12-08	routine-v1	c7fb9caaa4c32d87d08ff1ee3fe040ddbdc6bcb66db5073dd480715d71f87c30	QUARTERLY_ROUTINE_V1.md at tag freeze-v1
 2026-12-08	ledger-format-v1	838aacd24b3ada47b4c4ffd3010498d6bf5ee2d3cf398cf931d5459567363e23	PAPER_LEDGER_FORMAT_V1.md at tag freeze-v1
+2026-12-08	freeze-commit-v1	3a357746ff949157b73866777b84b45ce711c14e	Git commit id of the private repository at tag freeze-v1 (SHA-1, not SHA-256): covers every tracked file (1,327) and the full history up to the freeze
+2026-12-08	research-db-v1	6cca0f28c57e3f0ec90116dfbbe1b79dc2b7d630f90c8f16663530d4f8613612	research.db: the research database used by strategy version 1, as at the freeze
+2026-12-08	store-v1	69f01a3d6e350568b673fe1aa4bdb19b1e505b0f1b42f26074f2ea24c9e68afb	quarterly_xbrl_v2_stagev14e.db: the fundamentals store read by strategy version 1
+2026-12-08	results-v1	04b47a5f69852e491c99cc6a8ddb1c438f720194c330336584a8c87ce28f7e5a	rr48_runs.tsv: index of the 48 backtest runs of strategy version 1, one line per run with the SHA-256 of its result file
