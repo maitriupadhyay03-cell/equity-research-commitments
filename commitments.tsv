@@ -7,3 +7,6 @@ date	id	sha256	note
 2026-12-08	research-db-v1	6cca0f28c57e3f0ec90116dfbbe1b79dc2b7d630f90c8f16663530d4f8613612	research.db: the research database used by strategy version 1, as at the freeze
 2026-12-08	store-v1	69f01a3d6e350568b673fe1aa4bdb19b1e505b0f1b42f26074f2ea24c9e68afb	quarterly_xbrl_v2_stagev14e.db: the fundamentals store read by strategy version 1
 2026-12-08	results-v1	04b47a5f69852e491c99cc6a8ddb1c438f720194c330336584a8c87ce28f7e5a	rr48_runs.tsv: index of the 48 backtest runs of strategy version 1, one line per run with the SHA-256 of its result file
+2026-12-09	protocol-v2	6c0042bfcaff212b2860b46253012487095baed122d62c1b41d88b6ca0b82773	PAPER_TRADING_PROTOCOL_V2.md at commit 3f25a8e (private repository): run on the trade-date evening, two data cutoffs
+2026-12-09	routine-v2	3152bfe28ef054f72eab5d3cbdc6c0db06a2c952042b4c2a300f0fdfca86f28e	QUARTERLY_ROUTINE_V2.md at commit 3f25a8e (private repository): hash published the same night
+2026-12-09	ledger-format-v2	09d6a410a56a852576971e51c842e4afe697aefbf665a6e00043824597ed3329	PAPER_LEDGER_FORMAT_V2.md at commit 3f25a8e (private repository): input manifest hash and OpenTimestamps on each public line
